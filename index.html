@@ -1,68 +1,93 @@
 <!DOCTYPE html>
 <html lang="es"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Fiesta de Fin de Año · Primavera Events Group</title>
-<meta name="description" content="Domingo 27 de diciembre, a partir de las 5:00 p. m. Queremos compartir este brindis contigo.">
+<meta name="description" content="Tienes una invitación. Domingo 27 de diciembre, a partir de las 5:00 p. m.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0b0a0a">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:url" content="https://5410m0n0c001.github.io/invitacion_fin_de_ano_2026-/">
 <meta property="og:title" content="Fiesta de Fin de Año · Primavera Events Group">
-<meta property="og:description" content="Domingo 27 de diciembre, a partir de las 5:00 p. m. Queremos compartir este brindis contigo.">
+<meta property="og:description" content="Tienes una invitación. Domingo 27 de diciembre, a partir de las 5:00 p. m.">
 <meta property="og:image" content="https://5410m0n0c001.github.io/invitacion_fin_de_ano_2026-/web/vista_previa.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="774">
 <link rel="icon" href="web/logo.png">
-<style>
-@font-face{font-family:Playfair;src:url(web/PlayfairDisplay-Bold.woff2);font-weight:700;font-display:swap}
-@font-face{font-family:Playfair;src:url(web/PlayfairDisplay-Italic.woff2);font-style:italic;font-display:swap}
-@font-face{font-family:Poppins;src:url(web/Poppins-Regular.woff2);font-weight:400;font-display:swap}
-@font-face{font-family:Poppins;src:url(web/Poppins-Medium.woff2);font-weight:500;font-display:swap}
-*{margin:0;box-sizing:border-box}
-body{min-height:100svh;display:grid;grid-template-columns:minmax(0,540px);place-content:center;padding:12px;background:radial-gradient(circle at 50% 30%,#33241a,#17110f 45%,#0b0a0a 85%) #0b0a0a;color:#FAF5EF;font-family:Poppins,sans-serif;text-align:center}
-main{min-height:calc(100svh - 24px);display:flex;flex-direction:column;justify-content:center;padding:22px 18px;border:1px solid #C7A86B;outline:1px solid #C7A86B66;outline-offset:-6px}
-.logo{width:58px;height:auto;display:block;margin:0 auto 10px}
-.marca{font-size:14px;font-weight:500;letter-spacing:3px;text-indent:3px;color:#E3C98F}
-.lema{font:italic 18px/1.4 Playfair,serif;color:#E3C98F}
-.fuegos{display:flex;align-items:center;justify-content:center;margin:6px 0 2px}
-.fuegos canvas{width:34%;margin:0 -2%;aspect-ratio:1;animation:abrir 1.6s cubic-bezier(.1,.7,.3,1) both,brillo 4s 2.4s ease-in-out infinite alternate}
-.fuegos canvas:nth-child(2){width:46%}
-.fuegos canvas:nth-child(1){animation-delay:.5s,2.6s}
-.fuegos canvas:nth-child(3){animation-delay:.9s,3.4s}
-@keyframes abrir{from{transform:scale(.05);opacity:0}30%{opacity:1}to{transform:none}}
-@keyframes brillo{to{opacity:.6}}
-h1{font:700 clamp(28px,10.6vw,54px)/1.05 Playfair,serif}
-h1 em{display:block;font-weight:400;font-size:1.65em;line-height:1.1;color:#E3C98F;white-space:nowrap}
-.frase{font-size:17px;line-height:1.5;margin:16px 0 24px;text-wrap:balance}
-.datos{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid #C7A86B}
-.d{padding:16px 6px 18px;border-bottom:1px solid #C7A86B}
-.d:first-child{border-right:1px solid #C7A86B}
-.w{grid-column:1/3}
-h2{font-size:14px;font-weight:500;letter-spacing:2.5px;color:#C7A86B;text-transform:uppercase}
-.v{font:700 22px/1.25 Playfair,serif;margin-top:4px;font-variant-numeric:lining-nums;text-wrap:balance}
-@media(prefers-reduced-motion:reduce){.fuegos canvas{animation:none}}
-</style></head><body>
+<link rel="stylesheet" href="web/estilo.css?v=5">
+</head><body class="cerrada">
+
+<canvas id="cielo" aria-hidden="true"></canvas>
+
+<!-- SOBRE -->
+<div id="sobre">
+ <div class="solapa"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+  <defs><linearGradient id="gs" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d1714"/><stop offset="1" stop-color="#3a2d24"/></linearGradient></defs>
+  <path d="M0 0H100L50 99Z" fill="url(#gs)"/><path d="M0 0L50 99L100 0" class="filo"/><path d="M5 0L50 89L95 0" class="filo fino"/></svg><p class="para"><span>Primavera Events Group</span><em>Tienes una<br>invitación</em></p></div>
+ <div class="cuerpo"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+  <defs><linearGradient id="gc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a211b"/><stop offset="1" stop-color="#171210"/></linearGradient></defs>
+  <rect width="100" height="100" fill="url(#gc)"/><path d="M0 0L50 55L0 100ZM100 0L50 55L100 100Z" fill="#0b0908"/><path d="M0 100L50 50L100 100Z" fill="url(#gc)"/><path d="M0 100L50 50L100 100" class="filo"/><path d="M8 100L50 58L92 100" class="filo fino"/></svg></div>
+ <button id="sello" aria-label="Abrir la invitación"><i></i></button>
+ <p class="toca">Toca el sello para abrir</p>
+</div>
+
 <main>
- <img class="logo" src="web/logo.png" alt="" width="64" height="89">
- <p class="marca">PRIMAVERA EVENTS GROUP</p>
- <p class="lema">El Arte de Servir</p>
- <div class="fuegos" aria-hidden="true"><canvas></canvas><canvas></canvas><canvas></canvas></div>
- <h1>Fiesta de <em>Fin de Año</em></h1>
- <p class="frase">Todo el año celebramos los sueños de otros. Esta vez el brindis es nuestro, y queremos compartirlo contigo.</p>
- <section class="datos">
-  <div class="d"><h2>Fecha</h2><p class="v">Domingo 27 de diciembre</p></div>
-  <div class="d"><h2>Hora</h2><p class="v">A partir de las 5:00 p.&nbsp;m.</p></div>
-  <div class="d w"><h2>Lugar</h2><p class="v">Por confirmar</p></div>
+ <section class="portada">
+  <div class="marca"><img src="web/logo.png" alt="" width="60" height="84"><b>Primavera Events Group</b><em>El Arte de Servir</em></div>
+  <div class="titulo">
+   <p class="ceja">Estás invitado a nuestra</p>
+   <h1><span>Fiesta de</span><strong class="oro">Fin de Año</strong></h1>
+   <p class="resumen">Domingo 27 de diciembre · 5:00&nbsp;p.&nbsp;m.</p>
+  </div>
+  <i class="baja" aria-hidden="true"></i>
+ </section>
+
+ <section class="mensaje v">
+  <p>Todo el año celebramos los sueños de otros.</p>
+  <p class="oro grande">Esta vez el brindis es nuestro,</p>
+  <p>y queremos compartirlo contigo.</p>
+ </section>
+
+ <section class="fotos">
+  <h2 class="v">Así celebramos el 2026</h2>
+  <figure class="v"><span class="arco"><img src="web/mesa.webp" alt="Mesa de mármol con copas ámbar y platos dorados" width="1080" height="1350" loading="lazy"></span><figcaption>Las mesas</figcaption></figure>
+  <figure class="v"><span class="arco"><img src="web/pastel.webp" alt="Pastel de cuatro pisos decorado con rosas" width="1080" height="1350" loading="lazy"></span><figcaption>Los detalles</figcaption></figure>
+  <figure class="v"><span class="arco"><img src="web/pista.webp" alt="Pista de baile iluminada con luces doradas y azules" width="1080" height="1350" loading="lazy"></span><figcaption>La pista</figcaption></figure>
+ </section>
+
+ <section class="cuando v" id="cuando">
+  <p class="ceja">Aparta la fecha</p>
+  <div class="fecha"><span>Domingo</span><strong class="oro">27</strong><span>Diciembre</span></div>
+  <svg class="reloj" viewBox="0 0 300 300" role="img" aria-label="Reloj que marca las cinco en punto">
+   <defs><linearGradient id="go" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6e3b4"/><stop offset=".45" stop-color="#C7A86B"/><stop offset=".7" stop-color="#f1d99d"/><stop offset="1" stop-color="#93743f"/></linearGradient>
+   <radialGradient id="gr"><stop offset="0" stop-color="#2a201a"/><stop offset="1" stop-color="#0f0c0b"/></radialGradient></defs>
+   <circle cx="150" cy="150" r="143" fill="url(#gr)" stroke="url(#go)" stroke-width="5"/><circle cx="150" cy="150" r="133" fill="none" stroke="url(#go)" stroke-width="1"/>
+   <g id="marcas"></g>
+   <g class="hora"><path d="M150 164L144.500 146L150 78L155.500 146Z" fill="url(#go)"/></g>
+   <g class="minuto"><path d="M150 170L146.500 146L150 44L153.500 146Z" fill="#FAF5EF"/></g>
+   <circle cx="150" cy="150" r="7" fill="url(#go)"/>
+  </svg>
+  <p class="hora-texto">A partir de las <b>5:00 p.&nbsp;m.</b></p>
+  <div id="cuenta" aria-live="off"><div><b>0</b><span>horas</span></div><div><b>0</b><span>minutos</span></div><div><b>0</b><span>segundos</span></div></div>
+  <a class="boton" target="_blank" rel="noopener" id="agenda">Agregar a mi calendario</a>
+ </section>
+
+ <section class="donde v">
+  <p class="ceja">Lugar</p>
+  <h2 id="lugar"></h2><p id="direccion"></p>
+  <a class="boton lleno" id="mapa" target="_blank" rel="noopener" hidden>Cómo llegar</a>
+ </section>
+
+ <section class="cierre" id="cierre">
+  <p class="ceja v">Gracias por este año</p>
+  <div class="anio oro" role="img" aria-label="De 2026 a 2027"><span>202</span><span class="rueda"><i><b>6</b><b>7</b></i></span></div>
+  <p class="frase v">Nos vemos el domingo para brindar por el que viene.</p>
+  <p class="toca-cielo v">Toca la pantalla y enciende el cielo</p>
+  <button class="boton v" id="compartir">Compartir invitación</button>
+  <footer><img src="web/logo.png" alt="Primavera Events Group" width="44" height="61"></footer>
  </section>
 </main>
-<script>
-// Fuegos artificiales: se dibujan una vez y se animan con CSS
-let s=2027;const R=()=>(s=(s*16807)%2147483647)/2147483647;
-function fuego(c,n,col,a){
- c.width=c.height=640;const x=c.getContext('2d'),X=320,Y=300,r=275;x.lineCap='round';x.globalCompositeOperation='lighter';
- for(let i=0;i<n;i++){const t=(i+R()*.9)/n*6.283,L=r*(Math.sqrt(1-Math.pow(R()*2-1,2))*.55+.45)*(.86+R()*.14);let px,py;
-  for(let k=5;k<=39;k++){const q=k/46,d=L*(1-Math.pow(1-q,2.1)),nx=X+Math.cos(t)*d,ny=Y+Math.sin(t)*d+r*.1*q*q;
-   if(px!==undefined){x.strokeStyle=`rgba(${col},${Math.pow(Math.sin(Math.PI*q*.93),.8)*a*(.4+R()*.6)})`;x.lineWidth=1+2.6*q;x.beginPath();x.moveTo(px,py);x.lineTo(nx,ny);x.stroke()}
-   px=nx;py=ny}
-  const z=(2+R()*3.4)*4,w=x.createRadialGradient(px,py,0,px,py,z);w.addColorStop(0,`rgba(255,240,210,${a})`);w.addColorStop(.25,`rgba(${col},${.6*a})`);w.addColorStop(1,`rgba(${col},0)`);x.fillStyle=w;x.fillRect(px-z,py-z,2*z,2*z)}
-}
-const [f1,f2,f3]=document.querySelectorAll('.fuegos canvas');
-fuego(f2,130,'236,196,120',.95);fuego(f1,75,'232,98,126',.8);fuego(f3,75,'224,180,105',.75);
-</script></body></html>
+
+<button id="sonido" aria-label="Pausar la música" aria-pressed="true"><i></i><i></i><i></i><i></i></button>
+<audio id="cancion" src="web/cancion.mp3" loop preload="none"></audio>
+<script src="web/invitacion.js?v=5"></script>
+</body></html>
